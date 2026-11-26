@@ -4,6 +4,8 @@ How has America's list of the 5,000 fastest-growing private companies changed ov
 
 📓 **[Open the notebook](notebooks/inc5000_decade.ipynb)**. It runs top to bottom, and GitHub displays it with every chart and table.
 
+📊 **[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/fritz.jeffry.briones/viz/Inc5000DecadeREBUILD/Inc_5000EasiertoMakeHardertoTop)**: *Inc. 5000: Easier to Make, Harder to Top*, built from the CSVs in this repo.
+
 ![Growth needed by rank](images/growth_curve_by_rank.png)
 
 ## Business questions
