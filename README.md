@@ -6,6 +6,8 @@ How has America's list of the 5,000 fastest-growing private companies changed ov
 
 📊 **[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/fritz.jeffry.briones/viz/Inc5000DecadeREBUILD/Inc_5000EasiertoMakeHardertoTop)**: *Inc. 5000: Easier to Make, Harder to Top*, built from the CSVs in this repo.
 
+[![Tableau dashboard preview](images/tableau_dashboard.png)](https://public.tableau.com/app/profile/fritz.jeffry.briones/viz/Inc5000DecadeREBUILD/Inc_5000EasiertoMakeHardertoTop)
+
 ![Growth needed by rank](images/growth_curve_by_rank.png)
 
 ## Business questions
