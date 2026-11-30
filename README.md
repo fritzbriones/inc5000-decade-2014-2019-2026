@@ -1,5 +1,7 @@
 # A Decade of the Inc. 5000: 2014 → 2019 → 2026
 
+> 📝 **[Read the one-page decision memo](DECISION_MEMO.md)**: the recommendation, expected impact, risks and next step for decision-makers.
+
 How has America's list of the 5,000 fastest-growing private companies changed over twelve years? A Python and Jupyter analysis comparing the **2014, 2019 and 2026** Inc. 5000 lists, including how to analyze 2026 data that is **incomplete and biased** without being misled.
 
 📓 **[Open the notebook](notebooks/inc5000_decade.ipynb)**. It runs top to bottom, and GitHub displays it with every chart and table.
